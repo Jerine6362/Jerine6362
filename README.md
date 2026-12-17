@@ -1,9 +1,16 @@
-# Jerine C Binu
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0f172a,100:1e293b&text=Jerine%20C%20Binu&fontColor=e2e8f0&fontSize=34&fontAlignY=40&section=header" width="100%" alt="Jerine C Binu" />
 
-**Penetration Tester | SOC Analyst | AI & ML**
-Bengaluru, Karnataka, India
+<p align="center">
+  <b>Penetration Tester | SOC Analyst | AI &amp; ML</b><br/>
+  Bengaluru, Karnataka, India
+</p>
 
-[Portfolio](https://about-jerine.vercel.app) · [LinkedIn](https://linkedin.com/in/jerine-c-binu) · [Email](mailto:Jerine8124@gmail.com) · [Resume](https://github.com/Jerine6362/Jerine6362/blob/main/Jerine_Christ_Resume.pdf)
+<p align="center">
+  <a href="https://about-jerine.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1e293b?style=flat-square&logo=vercel&logoColor=e2e8f0" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/jerine-c-binu"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=flat-square&logo=linkedin&logoColor=e2e8f0" alt="LinkedIn" /></a>
+  <a href="mailto:Jerine8124@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=flat-square&logo=gmail&logoColor=e2e8f0" alt="Email" /></a>
+  <a href="https://github.com/Jerine6362/Jerine6362/blob/main/Jerine_Christ_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1e293b?style=flat-square&logo=readdotcv&logoColor=e2e8f0" alt="Resume" /></a>
+</p>
 
 ---
 
@@ -14,6 +21,34 @@ Penetration Tester and VAPT Analyst delivering OWASP Top 10-aligned assessments 
 - M.Sc. Artificial Intelligence & Cybersecurity, CHRIST (Deemed to be University), 2025 to 2027
 - Working towards the Certified Penetration Testing Specialist (CPTS) from Hack The Box
 - Active on Hack The Box and TryHackMe
+
+---
+
+## Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,linux,kali,pytorch,sklearn,fastapi,react,typescript,kotlin,mysql,git,github&theme=dark" alt="Tech stack" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Burp%20Suite-1e293b?style=flat-square" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Nmap-1e293b?style=flat-square" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Metasploit-1e293b?style=flat-square" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Nessus-1e293b?style=flat-square" alt="Nessus" />
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-1e293b?style=flat-square" alt="OWASP ZAP" />
+  <img src="https://img.shields.io/badge/SQLmap-1e293b?style=flat-square" alt="SQLmap" />
+  <img src="https://img.shields.io/badge/ffuf-1e293b?style=flat-square" alt="ffuf" />
+  <img src="https://img.shields.io/badge/Nikto-1e293b?style=flat-square" alt="Nikto" />
+  <img src="https://img.shields.io/badge/Wireshark-1e293b?style=flat-square" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Shodan-1e293b?style=flat-square" alt="Shodan" />
+  <img src="https://img.shields.io/badge/Ollama-1e293b?style=flat-square" alt="Ollama" />
+</p>
+
+| Area | Focus |
+|---|---|
+| Offensive Security | Penetration Testing (VAPT), OWASP Top 10, Web Security, IoT / Wireless Security, Risk Assessment, LLM Red-Teaming |
+| AI / ML | Python, Scikit-learn, Random Forest, PyTorch, Generative AI, Ollama |
+| Platforms & Dev | Kali Linux, Linux, SQL, Git, GitHub |
 
 ---
 
@@ -55,21 +90,27 @@ I also maintain a hardware security lab covering ESP32, RFID/NFC and sub-GHz rad
 
 ---
 
-## Skills
-
-| Area | Tools & Technologies |
-|---|---|
-| Offensive Security | Penetration Testing (VAPT), OWASP Top 10, Web Security, IoT / Wireless Security, Risk Assessment, LLM Red-Teaming |
-| Security Tools | Burp Suite, Nmap, Metasploit, Nessus, OWASP ZAP, SQLmap, ffuf, Nikto, Wireshark, Shodan |
-| AI / ML | Python, Scikit-learn, Random Forest, PyTorch, Generative AI, Ollama |
-| Platforms & Dev | Kali Linux, Linux, SQL, Git, GitHub |
-
----
-
 ## Certifications
 
 - Certified Penetration Testing Specialist (CPTS), Hack The Box *(in progress)*
 - Ethical Hacker, Cisco Networking Academy (2024)
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jerine6362&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e2e8f0&text_color=94a3b8&icon_color=64748b&hide_title=false&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jerine6362&layout=compact&hide_border=true&bg_color=0d1117&title_color=e2e8f0&text_color=94a3b8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Jerine6362&hide_border=true&background=0d1117&ring=475569&fire=94a3b8&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=94a3b8&sideLabels=94a3b8&dates=64748b" alt="Streak stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jerine6362&bg_color=0d1117&color=94a3b8&line=475569&point=e2e8f0&area=true&area_color=1e293b&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution graph" width="100%" />
+</p>
 
 ---
 
@@ -78,3 +119,5 @@ I also maintain a hardware security lab covering ESP32, RFID/NFC and sub-GHz rad
 - Email: [Jerine8124@gmail.com](mailto:Jerine8124@gmail.com)
 - LinkedIn: [linkedin.com/in/jerine-c-binu](https://linkedin.com/in/jerine-c-binu)
 - Portfolio: [about-jerine.vercel.app](https://about-jerine.vercel.app)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0:0f172a,100:1e293b" width="100%" alt="" />
