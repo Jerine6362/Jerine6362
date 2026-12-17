@@ -1,116 +1,80 @@
-[![Typing SVG](https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f172a,100:1e293b)](https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f172a,100:1e293b)
+# Jerine C Binu
 
-# Hi, I'm Jerine 👋
-### M.Sc. Artificial Intelligence & Cybersecurity Student
+**Penetration Tester | SOC Analyst | AI & ML**
+Bengaluru, Karnataka, India
 
-Building things around **AI, Cybersecurity, IoT, and Python**.
-
-- 🎓 CHRIST (Deemed to be University), Bengaluru
-- 🔐 Penetration Testing, VAPT & Wireless Security
-- 🎯 Actively solving CTF machines on **Hack The Box**
-- 🤖 Exploring Machine Learning and AI
-- 🐍 Python Enthusiast
-- 🌱 Currently learning Deep Learning and Advanced Security
-- 📍 Bengaluru, India
-- 📄 [My Resume](https://github.com/Jerine6362/Jerine6362/blob/main/Jerine_Christ_Resume.pdf)
+[Portfolio](https://about-jerine.vercel.app) · [LinkedIn](https://linkedin.com/in/jerine-c-binu) · [Email](mailto:Jerine8124@gmail.com) · [Resume](https://github.com/Jerine6362/Jerine6362/blob/main/Jerine_Christ_Resume.pdf)
 
 ---
 
-## 💻 Tech Stack
+## About
 
-![](https://skillicons.dev/icons?i=python,linux,kali,mysql,github,vscode,html,css,javascript)
+Penetration Tester and VAPT Analyst delivering OWASP Top 10-aligned assessments of web applications and IoT environments, backed by machine learning and LLM security experience. I run engagements end to end: scoping, exploitation, risk-rated reporting, remediation guidance and fix retesting. I also build original security tools, including an IIoT intrusion-detection system and an LLM red-teaming framework.
 
----
-
-## 🔐 Cybersecurity Toolkit
-
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-orange?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-blue?style=flat-square)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-black?style=flat-square)
-![ESP32](https://img.shields.io/badge/ESP32-IoT-red?style=flat-square)
-![VAPT](https://img.shields.io/badge/VAPT-Learning-success?style=flat-square)
-![HTB](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat-square&logo=hackthebox&logoColor=black)
+- M.Sc. Artificial Intelligence & Cybersecurity, CHRIST (Deemed to be University), 2025 to 2027
+- Working towards the Certified Penetration Testing Specialist (CPTS) from Hack The Box
+- Active on Hack The Box and TryHackMe
 
 ---
 
-# 🚀 Featured Projects
+## Experience
 
-## 🤖 T-800 — Dual-Engine VAPT Automation Framework
-Full-stack vulnerability assessment & penetration testing platform.
-- Windows engine (passive/API-based: Shodan, crt.sh, NVD, Vulners, WPScan API)
-- Kali Linux engine (native: Nmap, Nikto, WPScan CLI, SSLyze)
-- CVE correlation, consent-gate authorization, WAF-conditional scan intensity
-- FastAPI backend + React frontend, PDF reporting
+**Penetration Tester / VAPT Analyst**, Planigo (formerly SPOTON), CHRIST University
+*Nov 2025 – Nov 2026 · Part-time*
+- Led a VAPT engagement on Planigo's web application infrastructure, aligned with OWASP Top 10.
+- Reported High, Medium and Low severity findings with actionable remediation guidance.
+- Retested applied fixes to verify closure before engagement sign-off.
 
-## 🦇 ARKHAM — Async Reconnaissance Platform
-16-module asynchronous recon platform for footprinting, subdomain enumeration & vulnerability discovery.
-- WebSocket live scan streaming
-- Multi-format (PDF/JSON/HTML) automated reporting
-- Deployed on Render (backend) + Vercel (frontend)
-- Python, FastAPI, React/TypeScript
-
-## 🎯 Hack The Box — CTF Progress
-Actively solving HTB machines (beginner → intermediate), practicing:
-- Enumeration-first methodology
-- IDOR exploitation, SQLi, privilege escalation (GTFOBins)
-- pcap/traffic analysis
-- Structured post-exploitation reporting
-
-## 🔒 Web Application Security Lab
-Security testing using DVWA and Burp Suite.
-- SQL Injection · XSS · CSRF · Command Injection
-- HTTP Traffic Analysis & documented mitigations
-
-## 📡 IoT & Wireless Security Research
-- ESP32, RFID, NFC (PN532, RC522), CC1101, NRF24L01
-- WiFi & Bluetooth Security · Packet Analysis · Embedded Systems
-
-## 🛡️ LOCKDOWN — Android Malware/Spyware Detection
-Correlation-before-verdict architecture across four detection modules:
-- Permission Analyzer · Accessibility Auditor · Network Analyzer · APK Static Analyzer
-- Kotlin, Jetpack Compose
-
-## 🌐 Linux & Network Security Practice
-- Kali Linux · Linux CLI · Network Analysis · Reconnaissance · Pentest Methodologies
-
-## 🤖 AI & Machine Learning
-- Classification Models · MLP · Scikit-Learn · TensorFlow · Data Analysis
+**Software Service Engineer Intern**, Manipal Hospitals, Bengaluru
+*Mar 2025 – Apr 2025*
+- Provided technical support for TrackCare HIS and enterprise applications across 50+ hospital devices.
+- Resolved application, network and hardware incidents while following data-privacy practices for patient data.
 
 ---
 
-## 📊 GitHub Stats
+## Featured Projects
 
-![](https://github-readme-stats.vercel.app/api?username=Jerine6362&show_icons=true&theme=tokyonight&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Jerine6362&layout=compact&theme=tokyonight&hide_border=true)
+| Project | Description | Stack |
+|---|---|---|
+| **SENTRA-IIoT** | AI-powered Industrial IoT cybersecurity platform. Random Forest classifier detects 5 attack classes (DoS, MITM, Spoofing, Malware, Reconnaissance) at 93% accuracy, with a real-time detection dashboard. | Python, Scikit-learn |
+| **Evo Red Team** | Co-evolutionary LLM red-teaming framework that evolves adversarial prompts against local LLMs, scores responses with LLM judges and benchmarks cross-model transferability. | Python, Ollama, LLMs |
+| **T-800** | Dual-engine VAPT automation framework. A Windows engine handles passive and API-based collection; a Kali engine runs native tools. Includes CVE correlation, consent-gate authorization and PDF reporting. | FastAPI, React, Nmap, Nikto, SSLyze |
+| **ARKHAM** | 16-module asynchronous reconnaissance platform for footprinting, subdomain enumeration and vulnerability discovery, with live scan streaming over WebSockets and PDF/JSON/HTML reports. | Python, FastAPI, React, TypeScript |
+| **LOCKDOWN** | Android malware and spyware detection framework using a correlation-before-verdict design across permission, accessibility, network and APK static analysis modules. *(In development)* | Kotlin, Jetpack Compose |
 
----
-
-## 🔥 Streak Stats
-
-![](https://streak-stats.demolab.com?user=Jerine6362&theme=tokyonight&hide_border=true)
-
----
-
-## 📈 Contribution Graph
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=Jerine6362&theme=tokyo-night&hide_border=true)
+I also maintain a hardware security lab covering ESP32, RFID/NFC and sub-GHz radio research.
 
 ---
 
-## 🏆 Achievements
+## Security Engagements & Practice
 
-![](https://github-profile-trophy.vercel.app/?username=Jerine6362&theme=tokyonight&column=4&margin-w=15&margin-h=15&no-frame=true)
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/jerine-c-binu)
-[![Email](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail)](mailto:jerine.c@msaic.christuniversity.in)
-[![Resume](https://img.shields.io/badge/Resume-PDF-green?style=for-the-badge&logo=readdotcv)](https://github.com/Jerine6362/Jerine6362/blob/main/Jerine_Christ_Resume.pdf)
+- **Authorized VAPT, Naipunnya College:** assessed a live WordPress site across 10+ attack vectors, including WAF fingerprinting, user enumeration, XML-RPC abuse and brute-force testing, and delivered a severity-rated risk report.
+- **Hack The Box / TryHackMe:** enumeration-first methodology covering service discovery, exploitation, privilege escalation and post-exploitation, with written attack-path documentation.
+- **Custom VM engagement:** chained SQL injection, stored XSS and credential reuse through multiple privilege escalations to root.
+- **Web application labs:** OWASP Top 10 attacks practiced in DVWA with Burp Suite.
 
 ---
 
-> *Building things, breaking things, and understanding why they work.*
+## Skills
 
-[![Typing SVG](https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0f172a,100:1e293b)](https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0f172a,100:1e293b)
+| Area | Tools & Technologies |
+|---|---|
+| Offensive Security | Penetration Testing (VAPT), OWASP Top 10, Web Security, IoT / Wireless Security, Risk Assessment, LLM Red-Teaming |
+| Security Tools | Burp Suite, Nmap, Metasploit, Nessus, OWASP ZAP, SQLmap, ffuf, Nikto, Wireshark, Shodan |
+| AI / ML | Python, Scikit-learn, Random Forest, PyTorch, Generative AI, Ollama |
+| Platforms & Dev | Kali Linux, Linux, SQL, Git, GitHub |
+
+---
+
+## Certifications
+
+- Certified Penetration Testing Specialist (CPTS), Hack The Box *(in progress)*
+- Ethical Hacker, Cisco Networking Academy (2024)
+
+---
+
+## Contact
+
+- Email: [Jerine8124@gmail.com](mailto:Jerine8124@gmail.com)
+- LinkedIn: [linkedin.com/in/jerine-c-binu](https://linkedin.com/in/jerine-c-binu)
+- Portfolio: [about-jerine.vercel.app](https://about-jerine.vercel.app)
