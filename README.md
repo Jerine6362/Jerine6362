@@ -9,7 +9,6 @@
   <a href="https://about-jerine.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1e293b?style=flat-square&logo=vercel&logoColor=e2e8f0" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/jerine-c-binu"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=flat-square&logo=linkedin&logoColor=e2e8f0" alt="LinkedIn" /></a>
   <a href="mailto:Jerine8124@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=flat-square&logo=gmail&logoColor=e2e8f0" alt="Email" /></a>
-  <a href="https://github.com/Jerine6362/Jerine6362/blob/main/Jerine_Christ_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1e293b?style=flat-square&logo=readdotcv&logoColor=e2e8f0" alt="Resume" /></a>
 </p>
 
 ---
